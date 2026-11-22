@@ -1,0 +1,117 @@
+<!--META
+{"topic":"囲碁の歴史","title":"年に一度、将軍の前で打つ——「国家公認のプロ棋士」がいた時代の碁","lead":"江戸時代、囲碁の名人は幕府から俸禄を受け、毎年11月17日に江戸城で碁を打った。17歳の少年が老練な八段を赤面させた一手から、AIの「1万分の1」の一手まで。盤上に二百年ぶんの物語が詰まっている。","emoji":"⚫","accent":"#2E3B2F","glyph":"碁","hero_query":"go board stones"}
+META-->
+<section class="chapter">
+  <h2>11月17日の江戸城</h2>
+  <p>今週の火曜日、11月17日は、江戸時代の囲碁界にとって特別な日でした。国立国会図書館の展示解説によると、碁打ちたちは毎年この日に江戸城で、将軍の前で対局しました。「御城碁（おしろご）」です。</p>
+  <p>対局者の中心は、本因坊・井上・安井・林という四つの家（四家）の棋士です。四家は幕府から俸禄、つまり給料を受けていました。碁は趣味の域を超え、国が養う「職業」だったわけです。家元制で、井上家の当主は代々「因碩」を名乗るなど、名跡が受け継がれました。</p>
+  <p>将軍は毎回臨席したわけではなく、年を経るうちに、すでに打たれた碁を並べ直す儀式の色も濃くなったといいます。それでも勝負は真剣そのもの。結果が家の威信に直結し、四家は最高位「碁所」の座をめぐって激しく競いました。国が給料を払い、一年に一度の晴れ舞台で勝敗が家の名誉を決める。起業家の目で見れば、これは一種のリーグ戦ビジネスです。</p>
+</section>
+<blockquote class="pullquote">国が給料を払い、年に一度の晴れ舞台で家の名誉を賭ける。囲碁は、江戸のプロリーグだった。</blockquote>
+<section class="chapter">
+  <h2>19戦無敗の少年、秀策</h2>
+  <p>この舞台で伝説になったのが本因坊秀策です。1829年、広島の因島の近くの漁村に生まれ、碁の才を見出されて江戸の本因坊家に入門しました。御城碁では19戦全勝。「無敗」の名は、いまも碁の世界で語り継がれています。</p>
+  <p>英語圏の囲碁サイト GoMagic の評伝は、彼を「ほぼ黒番で無敵」と紹介し、穏やかな人柄だったと伝えます。1862年、数え33歳前後で、病に倒れた門下生を看病するうちに熱病に感染して亡くなりました。強さだけでなく、人柄でも愛された人だったのでしょう。</p>
+  <p>ちなみに、いまも彼の名で呼ばれる「秀策流」の布石は、本人の発明ではないそうです。同評伝は「彼は自分の名がついた形すら考案していない」と書きます。ただ、その形を徹底的に試し、使いこなしたのは彼でした。名を残すのは発明者とは限らない、という話です。</p>
+</section>
+<aside class="column">
+  <h3>コラム　耳が赤くなった一手</h3>
+  <p>秀策最大の逸話が1846年9月11日の「耳赤の一局」です。黒番は当時17歳・四段の秀策、白番は50歳近い八段の井上幻庵因碩。最初の対局は秀策が二子置いて打ちましたが、幻庵は勝てないと見て打ち切り、改めて互先で打たれたのがこの一局とされます。</p>
+  <p>観戦していた医師が、ある一手が打たれた瞬間に幻庵の耳が赤く染まったのに気づいた、というのが名前の由来です。黒の一手が四方に働く絶妙手だったと解説されます。ただし伝承で、結果は秀策の2目勝ち。実は序盤に定石の誤りもあったとされ、「完璧な少年」の伝説より、紙一重の勝負だった点が面白いのです。</p>
+</aside>
+<section class="chapter">
+  <h2>200年後、盤上に現れた「1万分の1」</h2>
+  <p>時は流れて2016年3月。韓国・ソウルで、Google DeepMind の AlphaGo が世界トップ級の李世ドル九段に4勝1敗で勝ちました。DeepMind によれば、この対局は世界で2億人以上が観たといいます。</p>
+  <p>象徴的なのが第2局の37手目です。DeepMind のページは「人間が打つ確率が1万分の1の手だった」と説明し、この手が「何世紀もの伝統的な知恵をひっくり返した」と書きます。面白いのは、李九段も第4局で、やはり「1万分の1」と評価された78手目で一勝を挙げたことです。人間も、常識の外に出た手で勝ったのです。</p>
+  <p>秀策の時代から、碁は「定石」という先人の知恵の積み重ねでした。AI はその外側に、まだ広い余白があることを示しました。DeepMind は、その後あらゆるレベルの棋士がこれらの手を研究し続けていると述べています。</p>
+</section>
+<figure class="video" data-yt="WXuK6gekU1Y"><figcaption>ドキュメンタリー映画『AlphaGo』全編（Google DeepMind 公式。約90分・英語）。37手目の場面もこの映画の見どころです。</figcaption></figure>
+<section class="chapter">
+  <h2>もっと知るには</h2>
+  <p>入門の一歩は「9路盤」です。通常の19路盤ではなく、縦横9本の小さな盤で打つ入門用の盤で、日本棋院の子ども向け教室でも、最初はこの盤を使うと案内されています。ルールを覚えたら、まず1局打ってみてください。1局15分ほどで終わります。</p>
+  <p>次の一歩は上の映画です。碁を知らなくても、勝負の緊張は伝わります。そのあとで、秀策の「耳赤の一局」を並べてみてください。同じ盤の上に、江戸とAIが並んで見えてくるはずです。</p>
+</section>
+<section class="sources">
+  <h2>ソース</h2>
+  <article class="en-src" data-words="3600">
+    <h3><a href="https://gomagic.org/on-shusaku/">On Honinbo Shusaku</a></h3>
+    <p class="en-ja">「本因坊秀策について」／GoMagic</p>
+    <ul class="pts">
+      <li>1829年、広島近くの因島の小さな漁村で生まれ、囲碁家元の本因坊家に弟子入りするため江戸へ出た。四つの幕府公認の碁の家の一つである。</li>
+      <li>将軍の前で打つ御城碁を19戦すべて勝った。特に黒番ではほぼ無敵だったと評される。</li>
+      <li>1862年、約33歳で、病気になった門下生を看病中に熱病をうつされて亡くなった。秀策流の形は本人の発明ではないが、彼が徹底的に試した。</li>
+    </ul>
+    <p class="orig">
+      <span class="en">“He did not even invent the pattern which bears his name.”</span>
+      <span class="ja">「彼は、自分の名がついた形すら発明していない。」</span>
+    </p>
+  </article>
+  <article class="en-src" data-words="300">
+    <h3><a href="https://deepmind.google/research/alphago/">AlphaGo</a></h3>
+    <p class="en-ja">「AlphaGo」／Google DeepMind</p>
+    <ul class="pts">
+      <li>2016年3月にソウルで行われた対局で AlphaGo は4勝1敗。観戦者は世界で2億人超。</li>
+      <li>第2局の37手目は「人間が打つ確率が1万分の1」の手で、勝利を決める創造的な一手になった。</li>
+      <li>李世ドルは第4局で、やはり1万分の1と評価された78手目を打った。あらゆるレベルの棋士が、以後これらの手を研究している。</li>
+    </ul>
+    <p class="orig">
+      <span class="en">“In game two, it played Move 37 — a move that had a 1 in 10,000 chance of being used.”</span>
+      <span class="ja">「第2局で、AlphaGo は37手目を打った。それが使われる確率は1万分の1の手だった。」</span>
+    </p>
+  </article>
+  <ul>
+    <li><a href="https://www.ndl.go.jp/kaleido/e/entry/22/2.html">Chapter 2: The System of Go</a> — 国立国会図書館。四家、俸禄、11月17日の御城碁、碁所</li>
+    <li><a href="https://en.wikipedia.org/wiki/Ear-reddening_game">Ear-reddening game</a> — Wikipedia。1846年9月11日の対局、耳赤の逸話、2目勝ち</li>
+  </ul>
+</section>
+<section class="rookies">
+  <article class="rookie">
+    <h3>ルカ・ブスコビッチ</h3>
+    <p class="why">クロアチア代表の19歳のセンターバックで、今季ブライトンにトッテナムから加入しました。ハイドゥク・スプリトの育成組織出身で、2023年2月、16歳の誕生日の2日後にトップリーグ初出場。その後ポーランド、ベルギー、ドイツ（ハンブルガーSV）と渡り歩き、ブンデスリーガの年間最優秀新人に選ばれました。今季はここまで10試合すべてに先発して888分に出場し、1ゴール。11月8日のブレントフォード戦（2-0）で、チームはプレミア2位まで上がっています。22日（日）はハル・シティとの試合が予定されています。見どころは、守備で体を張る場面と、ときどき見せる攻撃参加。ゴールを決められる守備の選手は珍しい存在です。</p>
+    <p class="kid">ディフェンスなのに、ゴールもとれる19さいの選手だよ。うしろから、チームをささえるところを見てみよう。</p>
+    <a href="https://www.brightonandhovealbion.com/media-article/mft-transfer-news-luka-vuskovic-tottenham-july-2026">Brighton & Hove Albion</a>
+  </article>
+  <p class="fav" data-date="2026-11-20">PSGのデンベレが、太ももの けがから なおって、土曜日のニース戦に出られそうだよ。水曜日にはローマとの大事な試合もあるよ。<a href="https://rotowire.com/soccer/headlines/ousmane-dembele-news-back-available-saturday-547466">RotoWire</a></p>
+</section>
+<section class="topics">
+  <h2>今週のトピックス</h2>
+  <div class="topic-group">
+    <h3>AI</h3>
+    <ul>
+      <li data-date="2026-11-18">Anthropic が新規株式公開（IPO）の価格を1株83ドルに決めた。上場予定の価格帯を上回り、時価総額は約1.5兆ドルとなる。<a href="https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/">TechCrunch</a>
+        <div class="digest" data-words="400">
+          <ul class="figs"><li><b>$83</b>1株の公開価格</li><li><b>約$813億</b>調達額</li><li><b>約$1.5兆</b>時価総額</li></ul>
+          <p class="body">Anthropic は11月18日、IPO の価格を1株83ドルとしました。当初の想定価格帯は70〜78ドルで、それを上回っています。売り出す株も当初の8.25億株から9.8億株へ増えました。調達額は約813億ドルで、記事によれば過去最大の IPO です。時価総額は完全希薄化ベースで約1.5兆ドル。5月の9,650億ドルからは上がったものの、同社が以前に目指したとされる約2兆ドルには届いていません。AMD、Broadcom、Google、Micron、Microsoft、Nvidia、TSMC Partners による260億ドルの議決権なし株式の購入も別にあります。創業者7人はそれぞれ約340万株を売却し、1人あたり約2.82億ドルになりました。上場先は Nasdaq、ティッカーは ANT で、取引開始は木曜です。</p>
+        </div>
+      </li>
+      <li data-date="2026-11-17">OpenAI が GPT-6.2 の Astra と Sol を公開した。<a href="https://llmgateway.io/timeline">LLM Gateway</a></li>
+      <li data-date="2026-11-18">Google が Gemini 4 Neon を公開した。<a href="https://llmgateway.io/timeline">LLM Gateway</a></li>
+    </ul>
+  </div>
+  <div class="topic-group">
+    <h3>クラフトビール</h3>
+    <ul>
+      <li data-date="2026-11-17">オハイオ州の Saucy Brew Works が、コロンバスのブリューパブを12月19日で閉める。運営費の上昇や、客の外食・飲酒の頻度の変化、家主との問題が理由とされる。<a href="https://www.yahoo.com/news/articles/columbus-saucy-brew-works-close-170000049.html">Yahoo News</a></li>
+    </ul>
+  </div>
+  <div class="topic-group">
+    <h3>海外フットボール</h3>
+    <ul>
+      <li data-date="2026-11-20">PSG のデンベレが、太ももの負傷から復帰してニース戦に出られる見通しになった。今季はここまで8試合で4ゴール5アシストを記録している。<a href="https://rotowire.com/soccer/headlines/ousmane-dembele-news-back-available-saturday-547466">RotoWire</a></li>
+      <li data-date="2026-11-19">PSG はリーグ8連勝、全大会12連勝をかけて、土曜にニースへ乗り込む。ニースの本拠地でPSGが負けたのは2022年が最後。<a href="https://www.sportsmole.co.uk/football/nice/preview/nice-vs-psg-prediction-team-news-lineups_609361.html">Sports Mole</a></li>
+    </ul>
+  </div>
+  <div class="topic-group">
+    <h3>エンタメ</h3>
+    <ul>
+      <li data-date="2026-11-19">Netflix が、FTX 崩壊を描く全8話のドラマ『The Altruists』の配信を始めた。サム・バンクマン＝フリード役はアンソニー・ボイル。<a href="https://tvguide.com/news/new-netflix-shows-and-movies-november-2026">TV Guide</a></li>
+      <li data-date="2026-11-21">ダコタ・ファニングとエル・ファニングが姉妹を演じる映画『The Nightingale』の最初のティーザーが公開された。公開は2027年3月19日（米国）。<a href="https://www.budapestreporter.com/first-trailer-for-budapest-shot-the-nightingale-unites-the-fanning-sisters/">Budapest Reporter</a></li>
+    </ul>
+  </div>
+  <div class="topic-group">
+    <h3>SNSバズ</h3>
+    <ul>
+      <li data-date="2026-11-21">TikTok で、フィストの曲「My Moon My Man」に乗せて恋人との映像をつなぐ動画が急上昇している。今週の投稿者は約959人で、先週から約2.8倍に増えた。<a href="https://virlo.ai/trends">Virlo</a></li>
+    </ul>
+  </div>
+</section>
