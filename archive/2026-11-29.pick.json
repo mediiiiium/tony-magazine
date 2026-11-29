@@ -1,0 +1,98 @@
+{
+ "ok": true,
+ "slot": "攻撃",
+ "japan_week": false,
+ "pool": 597,
+ "id": "390389",
+ "name": "Yassir Zabiri",
+ "age": 21,
+ "born": "2005-02-23",
+ "pos": "F",
+ "nat": "Morocco",
+ "lg": "esp.1",
+ "league": "ラ・リーガ",
+ "team_name": "Racing Santander",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+ "group": "攻撃",
+ "apps": 14,
+ "starts": 11,
+ "mins": 980,
+ "full": 5,
+ "g": 12.0,
+ "a": 0,
+ "sh": 39.0,
+ "sv": 0,
+ "ga_on": 23,
+ "cs_full": 0,
+ "team_games": 14,
+ "start_share": 0.7857142857142857,
+ "ga90": 2.1122448979591835,
+ "ga_a90": 1.1020408163265305,
+ "save_pct": 0.0,
+ "score": 0.8938941176470588,
+ "parts": {
+  "信頼": 0.30065359477124187,
+  "ゴール＋アシスト": 0.43529411764705883,
+  "シュート": 0.13529411764705881
+ },
+ "last5": [
+  {
+   "date": "2026-10-24",
+   "mins": 90,
+   "g": 1.0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-01",
+   "mins": 61,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-07",
+   "mins": 90,
+   "g": 1.0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-22",
+   "mins": 86,
+   "g": 2.0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-27",
+   "mins": 90,
+   "g": 1.0,
+   "a": 0
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-11-27",
+   "vs": "Levante",
+   "what": [
+    "1ゴール"
+   ]
+  }
+ ],
+ "ranks": {
+  "peers": 21,
+  "mins": 3,
+  "score": 2,
+  "g": 1,
+  "a": 13,
+  "ga_a90": 3
+ },
+ "p": {
+  "start_share": 0.7516339869281046,
+  "ga_a90": 0.9673202614379085,
+  "sh90": 0.9019607843137255
+ },
+ "runners_up": [
+  "Lamine Yamal（Barcelona・1.06）",
+  "Gustavo Varela（Monza・0.88）",
+  "Charalambos Kostoulas（Brighton & Hove Albion・0.85）",
+  "Antonio Raimondo（Frosinone・0.78）"
+ ]
+}
