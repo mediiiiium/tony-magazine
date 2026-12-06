@@ -1,0 +1,91 @@
+{
+ "ok": true,
+ "slot": "中盤",
+ "japan_week": true,
+ "pool": 637,
+ "id": "340015",
+ "name": "Kosuke Matsumura",
+ "age": 22,
+ "born": "2004-05-02",
+ "pos": "M",
+ "nat": "Japan",
+ "lg": "jpn.1",
+ "league": "J1リーグ",
+ "team_name": "Yokohama F. Marinos",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7116.png",
+ "group": "中盤",
+ "apps": 17,
+ "starts": 17,
+ "mins": 1336,
+ "full": 7,
+ "g": 0,
+ "a": 5.0,
+ "sh": 25.0,
+ "sv": 0,
+ "ga_on": 18,
+ "cs_full": 2,
+ "team_games": 17,
+ "start_share": 1.0,
+ "ga90": 1.2125748502994012,
+ "ga_a90": 0.33682634730538924,
+ "save_pct": 0.0,
+ "score": 0.49263275862068967,
+ "parts": {
+  "信頼": 0.35862068965517246,
+  "ゴール＋アシスト": 0.3064655172413793,
+  "シュート": 0.09892241379310344
+ },
+ "last5": [
+  {
+   "date": "2026-11-01",
+   "mins": 90,
+   "g": 0,
+   "a": 1.0
+  },
+  {
+   "date": "2026-11-07",
+   "mins": 70,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-21",
+   "mins": 79,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-25",
+   "mins": 59,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-29",
+   "mins": 56,
+   "g": 0,
+   "a": 0
+  }
+ ],
+ "events": [],
+ "ranks": {
+  "peers": 18,
+  "mins": 1,
+  "score": 1,
+  "g": 12,
+  "a": 1,
+  "ga_a90": 5
+ },
+ "p": {
+  "start_share": 0.896551724137931,
+  "ga_a90": 0.6810344827586207,
+  "sh90": 0.6594827586206896
+ },
+ "runners_up": [
+  "Arda Güler（Real Madrid・0.91）",
+  "Florian Wirtz（Liverpool・0.88）",
+  "Josh King（Fulham・0.87）",
+  "Julio Enciso（Ipswich Town・0.87）",
+  "Johan Manzambi（Aston Villa・0.86）"
+ ]
+}
