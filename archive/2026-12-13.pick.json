@@ -1,0 +1,101 @@
+{
+ "ok": true,
+ "slot": "守備",
+ "japan_week": false,
+ "pool": 663,
+ "id": "318390",
+ "name": "Tarik Muharemovic",
+ "age": 23,
+ "born": "2003-02-28",
+ "pos": "D",
+ "nat": "Bosnia and Herzegovina",
+ "lg": "eng.1",
+ "league": "プレミアリーグ",
+ "team_name": "Leeds United",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+ "group": "守備",
+ "apps": 15,
+ "starts": 15,
+ "mins": 1350,
+ "full": 15,
+ "g": 0,
+ "a": 2.0,
+ "sh": 11.0,
+ "sv": 0,
+ "ga_on": 12,
+ "cs_full": 6,
+ "team_games": 15,
+ "start_share": 1.0,
+ "ga90": 0.8,
+ "ga_a90": 0.13333333333333333,
+ "save_pct": 0.0,
+ "score": 0.8601321585903083,
+ "parts": {
+  "信頼": 0.35770925110132157,
+  "守りの結果": 0.3275330396475771,
+  "ゴール＋アシスト": 0.09118942731277532,
+  "規律": 0.08370044052863437
+ },
+ "last5": [
+  {
+   "date": "2026-11-21",
+   "mins": 90,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-28",
+   "mins": 90,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-12-02",
+   "mins": 90,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-12-05",
+   "mins": 90,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-12-12",
+   "mins": 90,
+   "g": 0,
+   "a": 0
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-12",
+   "vs": "Liverpool",
+   "what": [
+    "フル出場で無失点"
+   ]
+  }
+ ],
+ "ranks": {
+  "peers": 27,
+  "mins": 1,
+  "score": 2,
+  "ga90": 4,
+  "cs_full": 2,
+  "ga_a90": 7
+ },
+ "p": {
+  "start_share": 0.8942731277533039,
+  "ga_a90": 0.6079295154185022,
+  "cs_rate": 0.9295154185022027,
+  "ga90": 0.9383259911894273,
+  "cards90": 0.8370044052863437
+ },
+ "runners_up": [
+  "Luka Vuskovic（Brighton & Hove Albion・0.96）",
+  "Michael Kayode（Brentford・0.85）",
+  "Jacobo Ramón（Como・0.80）",
+  "Lewis Hall（Newcastle United・0.78）"
+ ]
+}
