@@ -1,0 +1,99 @@
+{
+ "ok": true,
+ "slot": "攻撃",
+ "japan_week": false,
+ "pool": 685,
+ "id": "362674",
+ "name": "Pio Esposito",
+ "age": 21,
+ "born": "2005-06-28",
+ "pos": "F",
+ "nat": "Italy",
+ "lg": "ita.1",
+ "league": "セリエA",
+ "team_name": "Internazionale",
+ "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+ "group": "攻撃",
+ "apps": 16,
+ "starts": 11,
+ "mins": 887,
+ "full": 3,
+ "g": 9.0,
+ "a": 2.0,
+ "sh": 31.0,
+ "sv": 0,
+ "ga_on": 11,
+ "cs_full": 0,
+ "team_games": 16,
+ "start_share": 0.6875,
+ "ga90": 1.116121758737317,
+ "ga_a90": 1.116121758737317,
+ "save_pct": 0.0,
+ "score": 0.8250827586206897,
+ "parts": {
+  "信頼": 0.27816091954022987,
+  "ゴール＋アシスト": 0.44741379310344825,
+  "シュート": 0.12327586206896551
+ },
+ "last5": [
+  {
+   "date": "2026-11-22",
+   "mins": 77,
+   "g": 3.0,
+   "a": 0
+  },
+  {
+   "date": "2026-11-28",
+   "mins": 31,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-12-05",
+   "mins": 34,
+   "g": 2.0,
+   "a": 0
+  },
+  {
+   "date": "2026-12-13",
+   "mins": 90,
+   "g": 0,
+   "a": 0
+  },
+  {
+   "date": "2026-12-18",
+   "mins": 76,
+   "g": 1.0,
+   "a": 1.0
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-18",
+   "vs": "Lecce",
+   "what": [
+    "1ゴール",
+    "1アシスト"
+   ]
+  }
+ ],
+ "ranks": {
+  "peers": 20,
+  "mins": 9,
+  "score": 2,
+  "g": 2,
+  "a": 4,
+  "ga_a90": 1
+ },
+ "p": {
+  "start_share": 0.6954022988505747,
+  "ga_a90": 0.9942528735632183,
+  "sh90": 0.8218390804597702
+ },
+ "runners_up": [
+  "Lamine Yamal（Barcelona・1.03）",
+  "Yassir Zabiri（Racing Santander・0.92）",
+  "Gustavo Varela（Monza・0.90）",
+  "Charalambos Kostoulas（Brighton & Hove Albion・0.87）"
+ ]
+}
